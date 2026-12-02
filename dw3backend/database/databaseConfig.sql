@@ -71,27 +71,27 @@ WHERE pasto.descricao = 'Pasto Sul'
   AND NOT EXISTS (SELECT 1 FROM piquete WHERE descricao = 'Piquete S1');
 
 INSERT INTO animal (nome, datanasc)
-SELECT 'Mimosa', DATE '2021-03-15'
-WHERE NOT EXISTS (SELECT 1 FROM animal WHERE nome = 'Mimosa');
+SELECT 'Bola de Neve', DATE '2021-03-15'
+WHERE NOT EXISTS (SELECT 1 FROM animal WHERE nome = 'Bola de Neve');
 
 INSERT INTO animal (nome, datanasc)
-SELECT 'Estrela', DATE '2022-07-02'
-WHERE NOT EXISTS (SELECT 1 FROM animal WHERE nome = 'Estrela');
+SELECT 'Napoleão', DATE '2022-07-02'
+WHERE NOT EXISTS (SELECT 1 FROM animal WHERE nome = 'Napoleão');
 
 INSERT INTO animal (nome, datanasc)
-SELECT 'Trovão', DATE '2020-11-20'
-WHERE NOT EXISTS (SELECT 1 FROM animal WHERE nome = 'Trovão');
+SELECT 'Sansão', DATE '2020-11-20'
+WHERE NOT EXISTS (SELECT 1 FROM animal WHERE nome = 'Sansão');
 
 INSERT INTO alocado (animalidfk, piqueteidfk, datainicio, datafinal)
 SELECT animal.animalid, piquete.piqueteid, DATE '2026-11-01', DATE '2026-11-10'
 FROM animal, piquete
-WHERE animal.nome = 'Mimosa'
+WHERE animal.nome = 'Bola de Neve'
   AND piquete.descricao = 'Piquete N1'
   AND NOT EXISTS (SELECT 1 FROM alocado WHERE alocado.animalidfk = animal.animalid);
 
 INSERT INTO alocado (animalidfk, piqueteidfk, datainicio, datafinal)
 SELECT animal.animalid, piquete.piqueteid, DATE '2026-11-11', NULL
 FROM animal, piquete
-WHERE animal.nome = 'Estrela'
+WHERE animal.nome = 'Napoleão'
   AND piquete.descricao = 'Piquete N2'
   AND NOT EXISTS (SELECT 1 FROM alocado WHERE alocado.animalidfk = animal.animalid);
