@@ -1,6 +1,6 @@
 # ERP de Pastejo Rotacionado
 
-Projeto do Trabalho 3 de Desenvolvimento Web III para controle de pastos, piquetes, animais e alocações. O acesso padrão usa usuário `admin` e senha `admin`.
+Projeto do Trabalho 3 de Desenvolvimento Web III para controle de pastos, piquetes, animais e alocações. O acesso padrão usa usuário `admin` e senha `admin`
 
 ## Como o projeto funciona
 
